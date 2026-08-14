@@ -5,7 +5,7 @@ const porta = 3000;
 const server = http.createServer();
 
 const requisicao = (req, res) => {
-    console.log('requisição recebida! $(req.method) $(req.url)');
+    console.log('recurso criado' , '$(req.method) $(req.url)');
 
     res.statusCode = 201;
     res.setHeader('Content-Type', 'application/json');
